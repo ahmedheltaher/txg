@@ -16,7 +16,7 @@
 		"@fastify/swagger-ui": "^3.0.0",
 		"@txg/shared-contracts": "file:../shared-contracts",
 		"amqplib": "^0.10.3",
-		"bcrypt": "^5.1.1",
+		"bcrypt": "^6.0.0",
 		"dotenv": "^16.4.1",
 		"fastify": "^4.26.0",
 		"jsonwebtoken": "^9.0.2",
