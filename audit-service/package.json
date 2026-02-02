@@ -17,7 +17,7 @@
 		"@txg/shared-contracts": "file:../shared-contracts",
 		"amqplib": "^0.10.3",
 		"dotenv": "^16.4.1",
-		"fastify": "^4.26.0",
+		"fastify": "^5.7.3",
 		"pg": "^8.11.3",
 		"pg-hstore": "^2.3.4",
 		"pino-pretty": "^10.3.1",
